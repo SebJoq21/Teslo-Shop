@@ -1,9 +1,9 @@
-import { Button } from "@/components/ui/button"
+import { CustomJumbotron } from "@/shop/components/CustomJumbotron"
 
 export const HomePage = () => {
   return (
-    <div>HomePage
-      <Button>Hola mundo</Button>
-    </div>
+    <>
+    <CustomJumbotron title="Todos los productos"/>
+    </>
   )
 }
